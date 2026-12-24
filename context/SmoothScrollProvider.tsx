@@ -1,21 +1,6 @@
 "use client";
 
-import { ReactLenis, useLenis } from "lenis/react";
-import { usePathname } from "next/navigation";
-import { useEffect } from "react";
-
-function ScrollReset() {
-  const pathname = usePathname();
-  const lenis = useLenis();
-
-  useEffect(() => {
-    if (lenis) {
-      lenis.scrollTo(0);
-    }
-  }, [pathname, lenis]);
-
-  return null;
-}
+import { ReactLenis } from "lenis/react";
 
 export default function SmoothScrollProvider({
   children,
@@ -35,8 +20,6 @@ export default function SmoothScrollProvider({
         touchMultiplier: 1.5,
       }}
     >
-      {/* Inyectamos el reseteador aquí dentro */}
-      <ScrollReset />
       {children}
     </ReactLenis>
   );

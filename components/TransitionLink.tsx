@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { useRouter } from "@/i18n/routing";
+import { usePathname, useRouter } from "@/i18n/routing";
 import { useLenis } from "lenis/react";
 import gsap from "gsap";
 
@@ -12,13 +12,12 @@ interface TransitionLinkProps extends React.AnchorHTMLAttributes<HTMLAnchorEleme
 
 export default function TransitionLink({ href, children, onClick, ...props }: TransitionLinkProps) {
   const router = useRouter();
+  const pathname = usePathname();
   const lenis = useLenis();
 
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    console.log("TransitionLink: Click intercepted on", href);
     // Execute custom onClick behavior (e.g. closing the mobile menu) first
     if (onClick) {
-      console.log("TransitionLink: Calling onClick prop");
       onClick(e);
     }
 
@@ -31,22 +30,21 @@ export default function TransitionLink({ href, children, onClick, ...props }: Tr
     // Preserve native browser special clicks (middle-click, cmd/ctrl-click)
     const isSpecialClick = e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0;
 
-    console.log("TransitionLink: Conditions evaluation:", {
-      isInternal,
-      isDownload,
-      isHash,
-      isNewTab,
-      isSpecialClick,
-    });
-
     if (isInternal && !isDownload && !isHash && !isNewTab && !isSpecialClick) {
       e.preventDefault();
 
+      // Stopped means a transition is already running: a second one would leave the curtain closed.
+      if (lenis?.isStopped) return;
+
+      // The curtain only opens when the path changes, so the current page just goes back to the top.
+      if (href === pathname) {
+        lenis?.scrollTo(0);
+        return;
+      }
+
       const curtain = document.getElementById("transition-curtain");
-      console.log("TransitionLink: Curtain element found:", curtain);
       
       if (!curtain) {
-        console.warn("TransitionLink: Curtain not found, pushing route instantly");
         router.push(href);
         return;
       }
@@ -55,7 +53,6 @@ export default function TransitionLink({ href, children, onClick, ...props }: Tr
       lenis?.stop();
 
       // Slide the curtain up to cover the viewport
-      console.log("TransitionLink: Starting exit animation");
       curtain.style.backgroundColor = "";
       gsap.killTweensOf(curtain);
       gsap.fromTo(
@@ -67,7 +64,6 @@ export default function TransitionLink({ href, children, onClick, ...props }: Tr
           duration: 0.6,
           ease: "power3.inOut",
           onComplete: () => {
-            console.log("TransitionLink: Exit animation complete, pushing route:", href);
             // Trigger actual navigation only after curtain covers screen
             router.push(href);
           },
