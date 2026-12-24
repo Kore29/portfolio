@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import TransitionLink from "./TransitionLink";
 import ThemeSwitch from "./ThemeSwitch";
+import LanguageSwitcher from "./LanguageSwitcher";
 import { useLenis } from "lenis/react";
 import { Menu, X } from "lucide-react";
 import { usePathname } from "next/navigation";
@@ -66,6 +67,7 @@ export default function Navbar() {
 
           {/* Desktop Nav Links */}
           <div className="hidden md:flex items-center gap-8 lg:gap-12">
+            <LanguageSwitcher />
             <ThemeSwitch />
             <TransitionLink href="/work" className="hover:text-zinc-400 transition-colors">
               {t("work")}
@@ -84,6 +86,7 @@ export default function Navbar() {
 
           {/* Mobile Menu Controls */}
           <div className="md:hidden flex items-center gap-4 z-50 pointer-events-auto">
+            <LanguageSwitcher />
             <ThemeSwitch />
             <button
               onClick={toggleMenu}

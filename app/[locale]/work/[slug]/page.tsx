@@ -114,7 +114,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(projectSchema) }}
       />
-      <PageHeader title={title.toLowerCase()} marquee={true} />
+      <PageHeader title={title.toLowerCase()} subtitle={category} />
 
       <div className="w-full relative aspect-[16/9] overflow-hidden mb-16">
         <Image
@@ -135,7 +135,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
               {t("detail.category")}
             </h2>
             <p className="text-zinc-900 dark:text-zinc-100 text-size-small">
-              {category}
+              {project.categories.map((c) => t(`categories.${c}`)).join(", ")}
             </p>
           </div>
           <div>

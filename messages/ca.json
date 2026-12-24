@@ -12,7 +12,8 @@
   "Navbar": {
     "work": "projectes",
     "about": "sobre mí",
-    "startProject": "iniciar projecte"
+    "startProject": "iniciar projecte",
+    "language": "idioma"
   },
   "Home": {
     "subtitle": "desenvolupo aplicacions web fullstack, automatitzo sistemes i creo solucions de programari basades en intel·ligència artificial."
@@ -31,7 +32,7 @@
     "learnMore": "saber-ne més...",
     "upc": {
       "company": "Universitat Politècnica de Catalunya (UPC)",
-      "role": "Enginyer de Software",
+      "role": "Estudiant d'Enginyeria",
       "period": "Setembre 2026 — Present",
       "description": "Estudiant d'Enginyeria de Software a la UPC, aprofundint en arquitectura de programari, disseny de sistemes, algorismes i computació."
     },
@@ -115,5 +116,10 @@
     "successToast": "missatge enviat amb èxit!",
     "errorToast": "error en enviar el missatge. si us plau torna-ho a provar.",
     "sendDirectMessage": "enviar un missatge directe →"
+  },
+  "NotFound": {
+    "title": "no és aquí",
+    "text": "aquesta pàgina no existeix o ha canviat de lloc.",
+    "link": "veure projectes"
   }
 }

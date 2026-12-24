@@ -20,10 +20,10 @@ export default function Contact({ hideCtaBanner = false }: ContactProps) {
           data-cursor="send message"
           className="block cursor-pointer select-none relative w-full py-8 md:py-16 mb-16 md:cursor-none"
         >
-          <div className="flex flex-col lg:flex-row items-center justify-center lg:justify-between w-full mx-auto gap-8 lg:gap-12">
+          <div className="flex flex-col xl:flex-row items-center justify-center xl:justify-between w-full mx-auto gap-8 xl:gap-12">
             {/* Left Side: GET IN */}
             <div className="leading-none">
-              <h2 className="text-[12vw] sm:text-[10vw] lg:text-[7.5vw] xl:text-[8vw] font-nohemi tracking-tighter dark:text-zinc-100 whitespace-nowrap select-none text-center lg:text-left">
+              <h2 className="text-[12vw] sm:text-[10vw] xl:text-[min(6vw,115px)] font-nohemi tracking-tighter dark:text-zinc-100 whitespace-nowrap select-none text-center xl:text-left">
                 {t("getIn")}
               </h2>
             </div>
@@ -44,7 +44,7 @@ export default function Contact({ hideCtaBanner = false }: ContactProps) {
 
             {/* Right Side: TOUCH */}
             <div className="leading-none">
-              <h2 className="text-[12vw] sm:text-[10vw] lg:text-[7.5vw] xl:text-[8vw] font-nohemi tracking-tighter dark:text-zinc-100 whitespace-nowrap select-none text-center lg:text-right">
+              <h2 className="text-[12vw] sm:text-[10vw] xl:text-[min(6vw,115px)] font-nohemi tracking-tighter dark:text-zinc-100 whitespace-nowrap select-none text-center xl:text-right">
                 {t("touch")}
               </h2>
             </div>

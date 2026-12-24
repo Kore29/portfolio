@@ -5,10 +5,9 @@ import { useEffect, useRef, useState } from "react";
 interface PageHeaderProps {
   title: string;
   subtitle?: string;
-  marquee?: boolean;
 }
 
-export default function PageHeader({ title, subtitle, marquee }: PageHeaderProps) {
+export default function PageHeader({ title, subtitle }: PageHeaderProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const textRef = useRef<HTMLHeadingElement>(null);
 
@@ -41,7 +40,7 @@ export default function PageHeader({ title, subtitle, marquee }: PageHeaderProps
 
         // Enforce a professional minimum size for readability (32px = 2rem)
         const minSize = 32;
-        if (!marquee && newFontSize < minSize) {
+        if (newFontSize < minSize) {
           newFontSize = minSize;
           newWhiteSpace = "normal";
         }
@@ -67,7 +66,7 @@ export default function PageHeader({ title, subtitle, marquee }: PageHeaderProps
     return () => {
       resizeObserver.disconnect();
     };
-  }, [title, marquee]);
+  }, [title]);
 
   return (
     <div
@@ -77,9 +76,7 @@ export default function PageHeader({ title, subtitle, marquee }: PageHeaderProps
       <h1
         ref={textRef}
         style={titleStyle}
-        className={`font-nohemi font-normal leading-[0.8] tracking-tighter text-[#222222] dark:text-zinc-100 inline-block ${
-          marquee ? "animate-marquee-single-l2r" : ""
-        }`}
+        className="font-nohemi font-normal leading-[0.8] tracking-tighter text-[#222222] dark:text-zinc-100 inline-block"
       >
         {title}
       </h1>

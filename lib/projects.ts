@@ -26,7 +26,6 @@ export const projects: Project[] = [
   },
   {
     slug: "volta",
-    github: "https://github.com/Kore29/volta",
     image: "/work/volta/volta-preview.webp",
     tags: ["Next.js", "WhatsApp-web.js", "Puppeteer", "PostgreSQL", "Docker"],
     flexClass: "flex-1",

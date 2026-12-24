@@ -12,7 +12,8 @@
   "Navbar": {
     "work": "projets",
     "about": "à propos",
-    "startProject": "démarrer un projet"
+    "startProject": "démarrer un projet",
+    "language": "langue"
   },
   "Home": {
     "subtitle": "je développe des applications web fullstack, automatise des systèmes et crée des solutions logicielles basées sur l'intelligence artificielle."
@@ -31,7 +32,7 @@
     "learnMore": "en savoir plus...",
     "upc": {
       "company": "Universitat Politècnica de Catalunya (UPC)",
-      "role": "Ingénieur Logiciel",
+      "role": "Étudiant en ingénierie",
       "period": "Septembre 2026 — Présent",
       "description": "Étudiant en ingénierie logicielle à l'UPC, approfondissant l'architecture logicielle, la conception de systèmes, les algorithmes et l'informatique."
     },
@@ -115,5 +116,10 @@
     "successToast": "message envoyé avec succès !",
     "errorToast": "échec de l'envoi du message. veuillez réessayer.",
     "sendDirectMessage": "envoyer un message direct →"
+  },
+  "NotFound": {
+    "title": "pas ici",
+    "text": "cette page n'existe pas ou a été déplacée.",
+    "link": "voir les projets"
   }
 }

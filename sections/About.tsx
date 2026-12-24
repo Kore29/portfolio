@@ -71,13 +71,6 @@ export default function About() {
               {t("approachDesc")}
             </p>
           </div>
-          <a
-            href="/resume.pdf"
-            download="Marti_Castano_Resume.pdf"
-            className="w-fit px-5 py-2.5 bg-zinc-100 hover:bg-zinc-200 text-zinc-900 text-size-small rounded transition-colors font-sans text-center"
-          >
-            {t("downloadResume")}
-          </a>
         </div>
       </div>
     </section>

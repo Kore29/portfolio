@@ -12,7 +12,8 @@
   "Navbar": {
     "work": "Projekte",
     "about": "über mich",
-    "startProject": "Projekt starten"
+    "startProject": "Projekt starten",
+    "language": "Sprache"
   },
   "Home": {
     "subtitle": "ich entwickle fullstack-Webanwendungen, automatisiere Systeme und baue KI-gestützte Softwarelösungen."
@@ -31,7 +32,7 @@
     "learnMore": "mehr erfahren...",
     "upc": {
       "company": "Universitat Politècnica de Catalunya (UPC)",
-      "role": "Software Engineer",
+      "role": "Student der Ingenieurwissenschaften",
       "period": "September 2026 — Heute",
       "description": "Software-Engineering-Student an der UPC mit Schwerpunkt auf Softwarearchitektur, Systemdesign, Algorithmen und Informatik."
     },
@@ -115,5 +116,10 @@
     "successToast": "Nachricht erfolgreich gesendet!",
     "errorToast": "Fehler beim Senden der Nachricht. Bitte versuche es erneut.",
     "sendDirectMessage": "direkte Nachricht senden →"
+  },
+  "NotFound": {
+    "title": "nicht hier",
+    "text": "diese Seite gibt es nicht oder sie ist umgezogen.",
+    "link": "Projekte ansehen"
   }
 }

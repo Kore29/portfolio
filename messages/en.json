@@ -12,7 +12,8 @@
   "Navbar": {
     "work": "work",
     "about": "about me",
-    "startProject": "start a project"
+    "startProject": "start a project",
+    "language": "language"
   },
   "Home": {
     "subtitle": "i build fullstack web applications, automate systems, and craft AI-powered software solutions."
@@ -31,7 +32,7 @@
     "learnMore": "learn more...",
     "upc": {
       "company": "Universitat Politècnica de Catalunya (UPC)",
-      "role": "Software Engineer",
+      "role": "Engineering Student",
       "period": "September 2026 — Present",
       "description": "Software Engineering student at UPC, delving into software architecture, systems design, algorithms, and computing."
     },
@@ -115,5 +116,10 @@
     "successToast": "message sent successfully!",
     "errorToast": "failed to send message. please try again.",
     "sendDirectMessage": "send a direct message →"
+  },
+  "NotFound": {
+    "title": "not here",
+    "text": "this page does not exist or has moved.",
+    "link": "see projects"
   }
 }

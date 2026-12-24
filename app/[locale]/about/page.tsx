@@ -43,13 +43,6 @@ export default async function AboutPage({
         <div className="lg:col-span-7 flex flex-col gap-6 text-zinc-700 dark:text-zinc-300 text-size-small font-sans">
           <p>{t("phrase")}</p>
           <p>{t("approachDesc")}</p>
-          <a
-            href="/resume.pdf"
-            download="Marti_Castano_Resume.pdf"
-            className="w-fit px-6 py-3 bg-zinc-100 hover:bg-zinc-200 text-zinc-900 text-size-small font-normal rounded transition-colors font-sans mt-2"
-          >
-            {t("downloadResume")}
-          </a>
         </div>
         {/* Right: Portrait Image */}
         <div className="lg:col-span-5 relative w-full aspect-[4/5] overflow-hidden">

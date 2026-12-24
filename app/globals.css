@@ -37,15 +37,3 @@
   animation: marquee-l2r 15s linear infinite;
 }
 
-@keyframes marquee-single-l2r {
-  from {
-    transform: translateX(calc(-50vw - 50%));
-  }
-  to {
-    transform: translateX(calc(50vw + 50%));
-  }
-}
-
-@utility animate-marquee-single-l2r {
-  animation: marquee-single-l2r 10s linear infinite;
-}
