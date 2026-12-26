@@ -114,6 +114,7 @@
     "sendButton": "Nachricht senden",
     "sendingButton": "wird gesendet...",
     "successToast": "Nachricht erfolgreich gesendet!",
+    "mailtoToast": "Deine E-Mail-App wurde geöffnet: Sende die Nachricht von dort aus.",
     "errorToast": "Fehler beim Senden der Nachricht. Bitte versuche es erneut.",
     "sendDirectMessage": "direkte Nachricht senden →"
   },

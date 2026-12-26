@@ -114,6 +114,7 @@
     "sendButton": "envoyer le message",
     "sendingButton": "envoi en cours...",
     "successToast": "message envoyé avec succès !",
+    "mailtoToast": "votre application de messagerie s'est ouverte : envoyez le message depuis celle-ci.",
     "errorToast": "échec de l'envoi du message. veuillez réessayer.",
     "sendDirectMessage": "envoyer un message direct →"
   },

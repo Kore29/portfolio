@@ -114,6 +114,7 @@
     "sendButton": "send message",
     "sendingButton": "sending...",
     "successToast": "message sent successfully!",
+    "mailtoToast": "your mail app has opened: send the message from there.",
     "errorToast": "failed to send message. please try again.",
     "sendDirectMessage": "send a direct message →"
   },

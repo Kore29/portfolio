@@ -114,6 +114,7 @@
     "sendButton": "enviar missatge",
     "sendingButton": "enviant...",
     "successToast": "missatge enviat amb èxit!",
+    "mailtoToast": "s'ha obert la teva app de correu: envia el missatge des d'allà.",
     "errorToast": "error en enviar el missatge. si us plau torna-ho a provar.",
     "sendDirectMessage": "enviar un missatge directe →"
   },

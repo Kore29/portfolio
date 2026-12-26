@@ -38,15 +38,15 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
         message: message.trim(),
       });
 
-      if (result.success) {
+      if (result.mailtoUrl) {
+        // Not sent yet: the visitor still has to send it from their mail app, so keep what they wrote.
+        window.location.href = result.mailtoUrl;
+        setStatus({ type: "success", text: t("mailtoToast") });
+      } else if (result.success) {
         setName("");
         setEmail("");
         setSubject("");
         setMessage("");
-
-        if (result.mailtoUrl) {
-          window.location.href = result.mailtoUrl;
-        }
 
         setStatus({ type: "success", text: t("successToast") });
         onSuccess?.();
@@ -140,7 +140,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-fit px-6 py-3 bg-zinc-100 hover:bg-zinc-200 disabled:bg-zinc-800 text-zinc-900 disabled:text-zinc-500 text-size-small font-normal rounded transition-colors font-sans mt-2 cursor-pointer"
+        className="w-fit px-6 py-3 bg-zinc-900 hover:bg-zinc-700 text-zinc-100 dark:bg-zinc-100 dark:hover:bg-zinc-200 dark:text-zinc-900 disabled:opacity-50 text-size-small font-normal rounded transition-colors font-sans mt-2 cursor-pointer"
       >
         {isSubmitting ? t("sendingButton") : t("sendButton")}
       </button>
