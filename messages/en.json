@@ -12,8 +12,7 @@
   "Navbar": {
     "work": "work",
     "about": "about me",
-    "startProject": "start a project",
-    "language": "language"
+    "startProject": "start a project"
   },
   "Home": {
     "subtitle": "i build fullstack web applications, automate systems, and craft AI-powered software solutions."
@@ -109,14 +108,30 @@
     "sendMessageTitle": "send a direct message",
     "nameLabel": "your name",
     "emailLabel": "your email",
-    "subjectLabel": "subject / reason",
-    "messageLabel": "message",
-    "sendButton": "send message",
+    "messageLabel": "tell me more, a couple of lines is enough",
+    "sendButton": "send",
     "sendingButton": "sending...",
-    "successToast": "message sent successfully!",
     "mailtoToast": "your mail app has opened: send the message from there.",
     "errorToast": "failed to send message. please try again.",
-    "sendDirectMessage": "send a direct message →"
+    "sendDirectMessage": "send a direct message →",
+    "intro": "hi martí, i'm",
+    "want": "and i want",
+    "reply": "reply to me at",
+    "emailHint": "you@email.com",
+    "missingToast": "something is still missing.",
+    "thanks": "thanks, {name}.",
+    "replyTo": "i'll reply to {email}",
+    "again": "something wrong? back to the message",
+    "direct": "would you rather write to me?",
+    "copy": "copy my email",
+    "copied": "email copied",
+    "wants": {
+      "web": "a website",
+      "app": "an app",
+      "automation": "to automate something",
+      "job": "to offer you a job",
+      "other": "something else"
+    }
   },
   "NotFound": {
     "title": "not here",

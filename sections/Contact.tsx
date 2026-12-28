@@ -1,6 +1,7 @@
 "use client";
 
 import TransitionLink from "../components/TransitionLink";
+import FitTitle from "../components/FitTitle";
 import { useTranslations } from "next-intl";
 
 interface ContactProps {
@@ -20,35 +21,7 @@ export default function Contact({ hideCtaBanner = false }: ContactProps) {
           data-cursor="send message"
           className="block cursor-pointer select-none relative w-full py-8 md:py-16 mb-16 md:cursor-none"
         >
-          <div className="flex flex-col xl:flex-row items-center justify-center xl:justify-between w-full mx-auto gap-8 xl:gap-12">
-            {/* Left Side: GET IN */}
-            <div className="leading-none">
-              <h2 className="text-[12vw] sm:text-[10vw] xl:text-[min(6vw,115px)] font-nohemi tracking-tighter dark:text-zinc-100 whitespace-nowrap select-none text-center xl:text-left">
-                {t("getIn")}
-              </h2>
-            </div>
-
-            {/* Center: Video Animation */}
-            <div className="w-56 h-56 sm:w-64 sm:h-64 lg:w-[400px] lg:h-[400px] xl:w-[450px] xl:h-[450px] overflow-hidden flex-shrink-0 relative">
-              <video
-                autoPlay
-                loop
-                muted
-                playsInline
-                className="w-full h-full object-cover"
-              >
-                <source src="/contact-animation.webm" type="video/webm" />
-                <source src="/contact-animation.mp4" type="video/mp4" />
-              </video>
-            </div>
-
-            {/* Right Side: TOUCH */}
-            <div className="leading-none">
-              <h2 className="text-[12vw] sm:text-[10vw] xl:text-[min(6vw,115px)] font-nohemi tracking-tighter dark:text-zinc-100 whitespace-nowrap select-none text-center xl:text-right">
-                {t("touch")}
-              </h2>
-            </div>
-          </div>
+          <FitTitle as="h2">{`${t("getIn")} ${t("touch")}`}</FitTitle>
         </TransitionLink>
       )}
 

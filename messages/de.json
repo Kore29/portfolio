@@ -12,8 +12,7 @@
   "Navbar": {
     "work": "Projekte",
     "about": "über mich",
-    "startProject": "Projekt starten",
-    "language": "Sprache"
+    "startProject": "Projekt starten"
   },
   "Home": {
     "subtitle": "ich entwickle fullstack-Webanwendungen, automatisiere Systeme und baue KI-gestützte Softwarelösungen."
@@ -107,16 +106,32 @@
     "socials": "Soziale Medien",
     "home": "Start",
     "sendMessageTitle": "direkte Nachricht senden",
-    "nameLabel": "Ihr Name",
-    "emailLabel": "Ihre E-Mail",
-    "subjectLabel": "Betreff / Grund",
-    "messageLabel": "Nachricht",
-    "sendButton": "Nachricht senden",
+    "nameLabel": "dein Name",
+    "emailLabel": "deine E-Mail",
+    "messageLabel": "erzähl mir mehr, ein paar Zeilen reichen",
+    "sendButton": "senden",
     "sendingButton": "wird gesendet...",
-    "successToast": "Nachricht erfolgreich gesendet!",
     "mailtoToast": "Deine E-Mail-App wurde geöffnet: Sende die Nachricht von dort aus.",
     "errorToast": "Fehler beim Senden der Nachricht. Bitte versuche es erneut.",
-    "sendDirectMessage": "direkte Nachricht senden →"
+    "sendDirectMessage": "direkte Nachricht senden →",
+    "intro": "hallo Martí, ich bin",
+    "want": "und möchte",
+    "reply": "antworte mir an",
+    "emailHint": "du@email.com",
+    "missingToast": "es fehlt noch etwas.",
+    "thanks": "danke, {name}.",
+    "replyTo": "ich antworte an {email}",
+    "again": "etwas falsch? zurück zur Nachricht",
+    "direct": "schreibst du mir lieber selbst?",
+    "copy": "meine E-Mail kopieren",
+    "copied": "E-Mail kopiert",
+    "wants": {
+      "web": "eine Website",
+      "app": "eine App",
+      "automation": "etwas automatisieren",
+      "job": "dir einen Job anbieten",
+      "other": "etwas anderes"
+    }
   },
   "NotFound": {
     "title": "nicht hier",

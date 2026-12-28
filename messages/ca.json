@@ -12,8 +12,7 @@
   "Navbar": {
     "work": "projectes",
     "about": "sobre mí",
-    "startProject": "iniciar projecte",
-    "language": "idioma"
+    "startProject": "iniciar projecte"
   },
   "Home": {
     "subtitle": "desenvolupo aplicacions web fullstack, automatitzo sistemes i creo solucions de programari basades en intel·ligència artificial."
@@ -109,14 +108,30 @@
     "sendMessageTitle": "enviar un missatge directe",
     "nameLabel": "el teu nom",
     "emailLabel": "el teu correu electrònic",
-    "subjectLabel": "assumpte / motiu",
-    "messageLabel": "missatge",
-    "sendButton": "enviar missatge",
+    "messageLabel": "explica'm més, amb un parell de línies n'hi ha prou",
+    "sendButton": "enviar",
     "sendingButton": "enviant...",
-    "successToast": "missatge enviat amb èxit!",
     "mailtoToast": "s'ha obert la teva app de correu: envia el missatge des d'allà.",
     "errorToast": "error en enviar el missatge. si us plau torna-ho a provar.",
-    "sendDirectMessage": "enviar un missatge directe →"
+    "sendDirectMessage": "enviar un missatge directe →",
+    "intro": "hola martí, soc",
+    "want": "i vull",
+    "reply": "respon-me a",
+    "emailHint": "tu@correu.com",
+    "missingToast": "et falta omplir alguna cosa.",
+    "thanks": "gràcies, {name}.",
+    "replyTo": "et responc a {email}",
+    "again": "algun error? tornar al missatge",
+    "direct": "prefereixes escriure'm tu?",
+    "copy": "copiar el meu correu",
+    "copied": "correu copiat",
+    "wants": {
+      "web": "una web",
+      "app": "una app",
+      "automation": "automatitzar alguna cosa",
+      "job": "oferir-te feina",
+      "other": "una altra cosa"
+    }
   },
   "NotFound": {
     "title": "no és aquí",

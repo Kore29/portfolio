@@ -12,8 +12,7 @@
   "Navbar": {
     "work": "projets",
     "about": "à propos",
-    "startProject": "démarrer un projet",
-    "language": "langue"
+    "startProject": "démarrer un projet"
   },
   "Home": {
     "subtitle": "je développe des applications web fullstack, automatise des systèmes et crée des solutions logicielles basées sur l'intelligence artificielle."
@@ -109,14 +108,30 @@
     "sendMessageTitle": "envoyer un message direct",
     "nameLabel": "votre nom",
     "emailLabel": "votre e-mail",
-    "subjectLabel": "sujet / motif",
-    "messageLabel": "message",
-    "sendButton": "envoyer le message",
+    "messageLabel": "dites-m’en plus, quelques lignes suffisent",
+    "sendButton": "envoyer",
     "sendingButton": "envoi en cours...",
-    "successToast": "message envoyé avec succès !",
     "mailtoToast": "votre application de messagerie s'est ouverte : envoyez le message depuis celle-ci.",
     "errorToast": "échec de l'envoi du message. veuillez réessayer.",
-    "sendDirectMessage": "envoyer un message direct →"
+    "sendDirectMessage": "envoyer un message direct →",
+    "intro": "bonjour martí, je suis",
+    "want": "et je veux",
+    "reply": "répondez-moi à",
+    "emailHint": "vous@email.com",
+    "missingToast": "il manque quelque chose.",
+    "thanks": "merci, {name}.",
+    "replyTo": "je vous réponds à {email}",
+    "again": "une erreur ? revenir au message",
+    "direct": "vous préférez m’écrire ?",
+    "copy": "copier mon e-mail",
+    "copied": "e-mail copié",
+    "wants": {
+      "web": "un site web",
+      "app": "une application",
+      "automation": "automatiser une tâche",
+      "job": "vous proposer un poste",
+      "other": "autre chose"
+    }
   },
   "NotFound": {
     "title": "pas ici",
